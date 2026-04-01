@@ -1,0 +1,6 @@
+langchain
+langchain-ollama
+reportlab
+Pillow
+pygments
+markdown2
